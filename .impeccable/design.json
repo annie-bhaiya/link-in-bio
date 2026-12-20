@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-20T18:52:20.545Z",
+  "title": "Design System: Divyansh Jain — Links",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "canonical": "#151512",
+        "displayName": "Ink",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.002 107)",
+          "oklch(26% 0.005 107)",
+          "oklch(38% 0.008 107)",
+          "oklch(49% 0.011 107)",
+          "oklch(61% 0.013 107)",
+          "oklch(72% 0.015 107)",
+          "oklch(84% 0.016 107)",
+          "oklch(95% 0.006 107)"
+        ]
+      },
+      "paper": {
+        "canonical": "#f4f1e7",
+        "displayName": "Paper",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.003 92)",
+          "oklch(26% 0.006 92)",
+          "oklch(38% 0.009 92)",
+          "oklch(49% 0.012 92)",
+          "oklch(61% 0.015 92)",
+          "oklch(72% 0.017 92)",
+          "oklch(84% 0.018 92)",
+          "oklch(95% 0.007 92)"
+        ]
+      },
+      "lime": {
+        "canonical": "#b5fa28",
+        "displayName": "Lime",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.031 128)",
+          "oklch(26% 0.073 128)",
+          "oklch(38% 0.112 128)",
+          "oklch(49% 0.150 128)",
+          "oklch(61% 0.183 128)",
+          "oklch(72% 0.207 128)",
+          "oklch(84% 0.220 128)",
+          "oklch(95% 0.086 128)"
+        ]
+      },
+      "muted": {
+        "canonical": "#59594f",
+        "displayName": "Muted",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.004 107)",
+          "oklch(26% 0.009 107)",
+          "oklch(38% 0.013 107)",
+          "oklch(49% 0.018 107)",
+          "oklch(61% 0.022 107)",
+          "oklch(72% 0.024 107)",
+          "oklch(84% 0.026 107)",
+          "oklch(95% 0.010 107)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Profile name in capitals."
+      },
+      "role": {
+        "displayName": "Role",
+        "purpose": "Italic occupation."
+      },
+      "heading": {
+        "displayName": "Heading",
+        "purpose": "Handwritten directory heading."
+      },
+      "platform": {
+        "displayName": "Platform",
+        "purpose": "Social network name."
+      },
+      "handle": {
+        "displayName": "Handle",
+        "purpose": "Account or community detail."
+      }
+    },
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Portrait trace (650ms), role highlight (380ms), staggered link reveal (340ms per row), row and arrow transitions (330ms)."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "59rem"
+      },
+      {
+        "name": "stacked-handles",
+        "value": "53rem"
+      },
+      {
+        "name": "single-column",
+        "value": "49rem"
+      },
+      {
+        "name": "hide-pointer",
+        "value": "22rem"
+      }
+    ],
+    "focus": {
+      "outline": "3px solid #151512",
+      "offset": "4px"
+    }
+  },
+  "components": [
+    {
+      "name": "Profile name",
+      "kind": "custom",
+      "refersTo": "name",
+      "description": "Set the name to the profile width.",
+      "html": "<div class=\"ds-profile\"><h1 class=\"ds-name\">Divyansh Jain</h1></div>",
+      "css": ".ds-profile{ text-align: center; container-type: inline-size; color:var(--ink,#151512)}.ds-name{margin:0; font: 400 18cqw/1.1 Anton, Impact, sans-serif; text-transform: uppercase; letter-spacing: -.025em; white-space: nowrap; margin-block: 1.5cqw 3.5cqw; }"
+    },
+    {
+      "name": "Occupation",
+      "kind": "custom",
+      "refersTo": "occupation",
+      "description": "Back the italic title with a lime stroke.",
+      "html": "<div class=\"ds-profile\"><span class=\"ds-role\">Entrepreneur</span></div>",
+      "css": ".ds-profile{ text-align: center; container-type: inline-size; color:var(--ink,#151512)}.ds-role{display:inline-block; position: relative; isolation: isolate; font: italic 400 max(1.5rem, 7.3cqw)/1.1 \"Instrument Serif\", Georgia, serif; }.ds-role::before{ content: \"\"; position: absolute; z-index: -1; background: var(--lime,#b5fa28); inset: 21% -8% 1%; transform: rotate(-3deg); clip-path: polygon(0 3%, 100% 0, 98% 32%, 100% 90%, 60% 96%, 8% 100%, 0 94%, 2% 62%); }"
+    },
+    {
+      "name": "Directory heading",
+      "kind": "custom",
+      "refersTo": "directory-heading",
+      "description": "Point to the index with a hand-drawn arrow.",
+      "html": "<div class=\"ds-heading\"><h2>Find me on</h2><svg class=\"ds-pointer\" viewBox=\"0 0 82 44\" aria-hidden=\"true\"> <path d=\"M3 10C29 2 57 8 70 38M53 29Q63 33 71 40L78 21\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"3.4\" /> </svg></div>",
+      "css": ".ds-heading{color:var(--ink,#151512);display:flex;align-items:center; gap: .95rem; margin: 0 0 1.3rem; }.ds-heading h2{margin:0; font: 650 clamp(2.25rem, 3.4vw, 3rem)/1 Caveat, cursive; transform: rotate(-4deg); }.ds-pointer{ width: clamp(3.3rem, 5.4vw, 5rem); margin-top: .9rem; }@media(max-width:49rem){.ds-heading{gap:.65rem;margin-bottom:.85rem}.ds-heading h2{font-size:2rem}.ds-pointer{width:3rem;margin-top:.5rem}}@media(max-width:22rem){.ds-pointer{display:none}}"
+    },
+    {
+      "name": "Destination",
+      "kind": "nav",
+      "refersTo": "destination",
+      "description": "Make the full row a single link.",
+      "html": "<a class=\"ds-link\" href=\"https://instagram.com/annie.bhaiya\"><svg class=\"ds-platform\" aria-hidden=\"true\" viewBox=\"0 0 24 24\"> <g stroke=\"currentColor\" stroke-width=\"2.2\" fill=\"none\"> <rect x=\"1.6\" y=\"1.6\" width=\"20.8\" height=\"20.8\" rx=\"6.2\" /> <circle cx=\"12\" cy=\"12\" r=\"4.8\" /> </g> <circle cx=\"18.2\" cy=\"5.8\" r=\"1.4\" /> </svg><span>Instagram</span><small>@annie.bhaiya</small><svg class=\"ds-arrow\" aria-hidden=\"true\" viewBox=\"0 0 24 24\"> <path d=\"M4 20 20 4M4 4h16v16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" /> </svg></a>",
+      "css": ".ds-link{font:100%/1.3 Arial,sans-serif;color:var(--ink,#151512); position: relative; isolation: isolate; display: grid; grid-template-columns: 1.15em 1fr auto 1em; align-items: center; gap: clamp(1rem, 1.65vw, 1.7rem); padding: .5em .25em; text-decoration: none; border-top: 1px solid var(--ink,#151512); min-height: clamp(3.8rem, min(8.5svh, 6.25vw), 5.5rem); font-weight: 700; font-size: clamp(1.4rem, min(2.14vw, 3.55svh), 2rem); letter-spacing: -.04em; border-bottom:1px solid var(--ink,#151512);box-sizing:border-box}.ds-link small{ font-size: clamp(.9rem, 1.2vw, 1.1rem); font-weight: 400; color: var(--muted,#59594f); letter-spacing: -.015em; }.ds-link svg{width:100%;aspect-ratio:1;fill:currentColor}.ds-link::before{ content: \"\"; position: absolute; z-index: -1; background: var(--lime,#b5fa28); inset: 7% -1.5%; clip-path: polygon(0 6%, 91% 0, 100% 3%, 99.5% 56%, 100% 94%, 6% 100%, .5% 95%, 1% 57%); transform: scaleX(0); transform-origin: left; transition: transform 330ms var(--ease-out,cubic-bezier(.16,1,.3,1)); }.ds-arrow{ transition: transform 330ms var(--ease-out,cubic-bezier(.16,1,.3,1)); }.ds-link:focus-visible{outline:3px solid var(--ink,#151512);outline-offset:4px}.ds-link:is(:focus-visible,:active)::before{transform:scaleX(1)}@media(hover:hover){.ds-link:hover::before{transform:scaleX(1)}.ds-link:hover .ds-arrow{transform:translate(8%,-8%)}}@media(max-width:59rem){.ds-link{font-size:1.25rem;gap:.85rem}.ds-link small{font-size:.875rem}}@media(max-width:53rem){.ds-link{grid-template-columns:1.3em 1fr 1.1em;gap:.06em .85em;line-height:1.12;min-height:4.3rem}.ds-link svg{grid-row:span 2}.ds-link small{grid-area:2/2}}@media(max-width:49rem){.ds-link{padding-inline:.12em}}@media(prefers-reduced-motion:reduce){.ds-link::before,.ds-arrow{transition:none}}"
+    },
+    {
+      "name": "Share",
+      "kind": "button",
+      "refersTo": "share",
+      "description": "Share the page or copy its address.",
+      "html": "<button class=\"ds-share\" type=\"button\"> <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"> <circle cx=\"6\" cy=\"12\" r=\"3\" /><circle cx=\"18\" cy=\"5\" r=\"3\" /><circle cx=\"18\" cy=\"19\" r=\"3\" /> <path d=\"m8.6 10.5 6.8-4m-6.8 7 6.8 4\" /> </svg> <span aria-live=\"polite\">Share</span> </button>",
+      "css": ".ds-share{display:inline-flex;align-items:center; margin-left: auto; cursor: pointer; gap: .6em; background: var(--ink,#151512); border: 0; color: var(--paper,#f4f1e7); border-radius: 3rem; padding: 0 1.35rem; min-height: 44px; font: bold .94rem Arial, sans-serif; }.ds-share svg{ width: 1.2em; fill: none; }.ds-share:focus-visible{outline:3px solid var(--ink,#151512);outline-offset:4px}.ds-share:is(:focus-visible,:active){background:var(--lime,#b5fa28);color:var(--ink,#151512)}@media(hover:hover){.ds-share:hover{background:var(--lime,#b5fa28);color:var(--ink,#151512)}}@media(max-width:49rem){.ds-share{font-size:.875rem;padding:0 1.1rem}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Printed Cover",
+    "overview": "A halftone portrait and a tightly set name anchor the page. An ink line loops around the cutout and turns lime where it crosses the photograph.\n\nThe directory takes its rhythm from a printed index. A handwritten heading points to the first rule, then bold platform names and lighter handles guide the eye down the list.",
+    "keyCharacteristics": [
+      "Warm, textured stock with registration marks",
+      "A monochrome cutout against a lime disc",
+      "Equally weighted rows"
+    ],
+    "rules": [
+      {
+        "name": "The Equal Weight Rule",
+        "body": "Keep every destination on paper at rest. A lime stroke follows the visitor’s choice.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do preserve the 3px ink focus outline with a 4px offset.",
+      "Do keep the whole row clickable when handles wrap below names."
+    ],
+    "donts": [
+      "Don't give one platform a permanent highlight.",
+      "Don't animate the page or link transitions when reduced motion is requested."
+    ]
+  }
+}
