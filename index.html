@@ -5,7 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Divyansh Jain — Links</title>
     <meta name="description" content="Visit the personal website and social profiles of Divyansh Jain, entrepreneur in Agra, Bharat." />
-    <meta name="theme-color" content="#f4f1e7" />
+    <meta name="theme-color" content="#171915" />
+    <script>
+      try {
+        if (localStorage.getItem("theme") === "light") {
+          document.documentElement.dataset.theme = "light";
+          document.querySelector('meta[name="theme-color"]').content = "#f4f1e7";
+        }
+      } catch {}
+    </script>
     <link rel="icon" type="image/png" href="images/main.png" />
     <link rel="preload" as="font" href="fonts/Anton.ttf" type="font/ttf" crossorigin />
     <link rel="stylesheet" href="styles.css" />
@@ -126,6 +134,7 @@
           <svg class="pointer" viewBox="0 0 82 44" aria-hidden="true">
             <path d="M3 10C29 2 57 8 70 38M53 29Q63 33 71 40L78 21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4" />
           </svg>
+          <button id="theme" type="button" aria-label="Switch to light theme">Light mode</button>
           <button id="share" type="button" hidden>
             <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
               <circle cx="6" cy="12" r="3" /><circle cx="18" cy="5" r="3" /><circle cx="18" cy="19" r="3" />
