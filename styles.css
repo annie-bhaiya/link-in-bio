@@ -26,6 +26,7 @@
 }
 
 :root {
+  zoom: .8;
   --paper: #171915;
   --ink: #f4f1e7;
   --lime: #b5fa28;
