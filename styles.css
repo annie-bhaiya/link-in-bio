@@ -352,6 +352,8 @@ body::after { top: 2rem; }
 }
 
 @media (max-width: 30rem) {
+  .heading { flex-wrap: wrap; }
+  .heading h2 { width: 100%; }
   .pointer { display: none; }
 }
 
