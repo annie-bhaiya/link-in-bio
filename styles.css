@@ -180,6 +180,25 @@ h1 {
   clip-path: polygon(0 3%, 100% 0, 98% 32%, 100% 90%, 60% 96%, 8% 100%, 0 94%, 2% 62%);
 }
 
+.introduction {
+  display: block;
+  max-width: 34ch;
+  margin-block: 1.25rem 1rem;
+  font-size: max(1rem, 3.6cqw);
+  line-height: 1.45;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+.introduction a {
+  color: var(--ink);
+  font-weight: 650;
+  text-decoration-color: var(--accent);
+  text-underline-offset: .18em;
+}
+
+.introduction a:hover { text-decoration-thickness: 2px; }
+
 .location {
   gap: .38em;
   font-size: max(.94rem, 3.7cqw);
