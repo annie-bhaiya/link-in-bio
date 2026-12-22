@@ -64,7 +64,16 @@ body {
   min-height: 100svh;
   padding: 0 var(--margin);
   display: grid;
-  grid-template-rows: 1fr auto;
+  grid-template-rows: auto 1fr auto;
+}
+
+.page-tools {
+  grid-row: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: .75rem;
+  padding-top: 3.25rem;
 }
 
 body::before {
@@ -88,7 +97,7 @@ svg { display: block; fill: currentColor; }
 h1, h2 { margin: 0; }
 
 main {
-  grid-row: 1;
+  grid-row: 2;
   align-self: center;
   display: grid;
   grid-template-columns: 44% 48%;
@@ -96,7 +105,7 @@ main {
   justify-content: space-between;
   width: min(100%, 84rem, 144svh);
   min-width: min(100%, 56rem);
-  margin: clamp(3.5rem, 7svh, 5rem) auto 1rem;
+  margin: 1rem auto;
 }
 
 .profile {
@@ -180,6 +189,7 @@ h1 {
   position: relative;
   isolation: isolate;
   font: italic 400 max(1.5rem, 7.3cqw)/1.1 "Instrument Serif", Georgia, serif;
+  color: #151512;
 }
 
 .role::before, nav a::before {
@@ -190,7 +200,7 @@ h1 {
 }
 
 .role::before {
-  inset: 21% -8% 1%;
+  inset: -4% -8% -2%;
   transform: rotate(-3deg);
   clip-path: polygon(0 3%, 100% 0, 98% 32%, 100% 90%, 60% 96%, 8% 100%, 0 94%, 2% 62%);
 }
@@ -236,19 +246,23 @@ h2 {
 .pointer { width: clamp(3.3rem, 5.4vw, 5rem); margin-top: .9rem; }
 
 #theme {
-  margin-left: auto;
+  display: grid;
+  place-items: center;
   cursor: pointer;
-  min-height: 44px;
-  padding: 0 .75rem;
-  border: 1px solid var(--ink);
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
   border-radius: 0;
   background: transparent;
   color: var(--ink);
-  font: 650 .875rem/1.2 var(--font-sans);
-  white-space: nowrap;
 }
 
-#theme:is(:hover, :focus-visible) { background: var(--lime); color: #151512; }
+#theme svg { width: 19px; height: 19px; transition: transform .3s; }
+#theme:hover svg { transform: rotate(25deg); }
+#theme .theme-moon, :root[data-theme="light"] #theme .theme-sun { display: none; }
+:root[data-theme="light"] #theme .theme-moon { display: block; }
+#theme:is(:hover, :focus-visible) { color: var(--accent); }
 
 #share {
   cursor: pointer;
@@ -313,7 +327,7 @@ nav a:is(:focus-visible, :active)::before { transform: scaleX(1); }
 }
 
 footer {
-  grid-row: 2;
+  grid-row: 3;
   justify-content: center;
   align-self: end;
   padding-block: 1rem 2rem;
@@ -352,8 +366,6 @@ body::after { top: 2rem; }
 }
 
 @media (max-width: 30rem) {
-  .heading { flex-wrap: wrap; }
-  .heading h2 { width: 100%; }
   .pointer { display: none; }
 }
 

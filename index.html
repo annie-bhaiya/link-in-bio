@@ -35,6 +35,23 @@
     </script>
   </head>
   <body>
+    <div class="page-tools">
+      <button id="share" type="button" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="6" cy="12" r="3" /><circle cx="18" cy="5" r="3" /><circle cx="18" cy="19" r="3" />
+          <path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4" />
+        </svg>
+        <span aria-live="polite">Share</span>
+      </button>
+      <button id="theme" type="button" aria-label="Switch to light theme" title="Switch to light theme">
+        <svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42M6.35 17.65l-1.42 1.42" />
+        </svg>
+        <svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+          <path d="M20.4 15.7A8.6 8.6 0 0 1 8.3 3.6 8.7 8.7 0 1 0 20.4 15.7Z" />
+        </svg>
+      </button>
+    </div>
     <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
       <symbol id="out" viewBox="0 0 24 24">
         <path d="M4 20 20 4M4 4h16v16" fill="none" stroke="currentColor" stroke-width="2" />
@@ -134,14 +151,6 @@
           <svg class="pointer" viewBox="0 0 82 44" aria-hidden="true">
             <path d="M3 10C29 2 57 8 70 38M53 29Q63 33 71 40L78 21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4" />
           </svg>
-          <button id="theme" type="button" aria-label="Switch to light theme">Light mode</button>
-          <button id="share" type="button" hidden>
-            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
-              <circle cx="6" cy="12" r="3" /><circle cx="18" cy="5" r="3" /><circle cx="18" cy="19" r="3" />
-              <path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4" />
-            </svg>
-            <span aria-live="polite">Share</span>
-          </button>
         </div>
         <a href="https://divyansh.live/">
           <svg class="platform" aria-hidden="true"><use href="#website" /></svg>

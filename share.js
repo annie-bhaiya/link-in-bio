@@ -3,8 +3,8 @@ const theme = document.getElementById("theme");
 const themeColor = document.querySelector('meta[name="theme-color"]');
 const updateThemeButton = () => {
   const light = document.documentElement.dataset.theme === "light";
-  theme.textContent = light ? "Dark mode" : "Light mode";
   theme.setAttribute("aria-label", `Switch to ${light ? "dark" : "light"} theme`);
+  theme.title = `Switch to ${light ? "dark" : "light"} theme`;
   themeColor.content = light ? "#f4f1e7" : "#171915";
 };
 
