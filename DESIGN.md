@@ -5,7 +5,7 @@ colors:
   ink: "#151512"
   paper: "#f4f1e7"
   lime: "#b5fa28"
-  muted: "#59594f"
+  muted: "#585851"
 typography:
   display:
     fontFamily: "Anton, Impact, sans-serif"
@@ -24,18 +24,18 @@ typography:
     fontWeight: 650
     lineHeight: 1
   platform:
-    fontFamily: "Arial, sans-serif"
+    fontFamily: "Archivo, Arial, sans-serif"
     fontSize: "clamp(1.4rem, min(2.14vw, 3.55svh), 2rem)"
-    fontWeight: 700
+    fontWeight: 650
     lineHeight: 1.3
-    letterSpacing: "-.04em"
+    letterSpacing: "-.018em"
   handle:
-    fontFamily: "Arial, sans-serif"
+    fontFamily: "Archivo, Arial, sans-serif"
     fontSize: "clamp(.9rem, 1.2vw, 1.1rem)"
     fontWeight: 400
     letterSpacing: "-.015em"
 rounded:
-  share: "3rem"
+  share: "0"
 spacing:
   margin: "clamp(1.25rem, 4vw, 5rem)"
   row-gap: "clamp(1rem, 1.65vw, 1.7rem)"

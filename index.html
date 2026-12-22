@@ -57,8 +57,18 @@
       <header class="profile">
         <svg class="portrait" viewBox="0 0 1240 1000" role="img" aria-label="Portrait of Divyansh Jain">
           <defs>
-            <!-- Trace in the photograph’s original 1080-pixel coordinate space. -->
-            <path id="outline" d="M4 916 27 870 66 828 95 809 100 800 132 788 144 772 165 761 200 761 207 754 254 750 265 732 275 728 298 740 326 742 341 724 361 718 414 621 396 572Q360 581 348 504L345 472 334 464 332 437 327 410 316 368 308 366 306 354 299 341 294 314 300 289 294 291 305 272 301 269 318 243 315 235 343 215 350 201 380 186 389 162 405 142 396 144 445 112 466 89 496 69 538 57 515 68 571 54 603 57 640 71 657 70 677 80 711 82 697 87 731 90 746 101 728 97 753 113 749 116 767 132 792 139 784 141 811 176 815 188 828 217 824 214 840 250 835 260 844 292 836 307 840 326 824 355 820 380 823 397 850 407 851 420 837 431 830 486 812 517 792 598 773 645 737 695 787 676 815 682 847 706 873 703 893 694 972 717 989 734 1044 744 1079 763 1078 867 1047 879 1029 877 1009 884 976 887 954 895 913 896 890 902 854 899 800 914 763 916 742 911 717 921 670 925 648 922 628 929 591 925 556 935 531 929 513 938 467 935 433 944 416 941 387 951 372 946 312 949 283 946 243 954 206 948 161 957 124 951 105 942 73 946 60 939 40 938 4 926Z" />
+            <!-- Trace in the photograph’s original 1254-pixel coordinate space. -->
+            <path id="outline" transform="translate(-245 -210) scale(1.2)" d="M384 936L334 930 321 916Q286 910 282 802L304 714
+        Q302 707 311 702C322 639 353 573 392 555Q415 545 444 544L471 530
+        Q492 488 504 483Q473 451 478 390L474 386 478 381 473 363
+        Q450 320 466 287L477 276 464 282Q470 269 489 267
+        Q473 235 505 238L520 231 514 238 541 220 562 227
+        Q583 220 609 231L628 230 645 248Q676 233 695 270
+        L704 296Q735 321 722 362L702 388 697 421 682 426 680 446
+        Q693 462 706 492L727 508C748 507 797 543 815 558
+        Q876 589 882 624C892 663 901 739 901 770L896 799
+        Q890 884 866 930L858 947 810 977 741 989 661 994
+        Q635 1020 567 1008L506 1016Q479 1013 468 952L416 938Z" />
             <clipPath id="cut"><use href="#outline" /></clipPath>
             <radialGradient id="dot">
               <stop stop-color="#000" /><stop offset="1" stop-color="#ccc" />
@@ -72,19 +82,19 @@
           </defs>
           <circle cx="615" cy="502" r="410" fill="var(--lime)" />
           <path d="M157 826C-103 790 211 564 478 503M1096 529C1250 401 1130 284 840 321" fill="none" stroke="currentColor" stroke-width="6" />
-          <g transform="translate(55 0)">
+          <g transform="translate(145 0)">
             <use href="#outline" fill="#fffef6" stroke="#fffef6" stroke-width="30" stroke-linejoin="round" />
             <g clip-path="url(#cut)">
               <g class="print">
-                <image href="images/profile.jpeg" width="1080" height="1080" />
+                <image href="images/main.png" width="1254" height="1254" transform="translate(-245 -210) scale(1.2)" />
                 <rect width="1080" height="1080" fill="url(#screen)" opacity=".32" />
               </g>
             </g>
           </g>
           <g stroke-linecap="round" stroke="currentColor" fill="none">
             <use href="#orbit" stroke-width="6" />
-            <g transform="translate(55 0)" clip-path="url(#cut)">
-              <use class="trace" href="#orbit" x="-55" stroke="var(--lime)" stroke-width="10" />
+            <g transform="translate(145 0)" clip-path="url(#cut)">
+              <use class="trace" href="#orbit" x="-145" stroke="var(--lime)" stroke-width="10" />
             </g>
             <path class="spark" d="M1064 453l64 152m-106-45 148-62m-138-2 128 66m-92 39 56-144" stroke-width="14" />
             <path d="M251 299 124 251M273 254 178 153M310 217 273 98" stroke-width="17" />
@@ -92,13 +102,14 @@
         </svg>
         <h1>Divyansh Jain</h1>
         <div class="bio">
-          <span class="role">Entrepreneur</span>
+          <span class="role">Entrepreneur</span></div>
+          <div class="bio">
           <span class="location">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z" fill="none" stroke="currentColor" stroke-width="2" />
               <circle cx="12" cy="10" r="3" />
             </svg>
-            Agra, Bharat
+            IIT Mandi
           </span>
         </div>
       </header>
@@ -129,16 +140,16 @@
           <small>@annie.bhaiya</small>
           <svg class="arrow" aria-hidden="true"><use href="#out" /></svg>
         </a>
-        <a href="https://www.linkedin.com/in/annie-bhaiya/">
+        <a href="https://linkedin.com/in/annie-bhaiya">
           <svg class="platform" aria-hidden="true"><use href="#linkedin" /></svg>
           <span>LinkedIn</span>
           <small>@annie-bhaiya</small>
           <svg class="arrow" aria-hidden="true"><use href="#out" /></svg>
         </a>
-        <a href="https://twitter.com/annie_bhaiya">
+        <a href="https://x.com/anniebhaiya">
           <svg class="platform" aria-hidden="true"><use href="#twitter" /></svg>
           <span>X</span>
-          <small>@annie_bhaiya</small>
+          <small>@anniebhaiya</small>
           <svg class="arrow" aria-hidden="true"><use href="#out" /></svg>
         </a>
         <a href="https://anniebhaiya.medium.com/">
@@ -147,7 +158,7 @@
           <small>@anniebhaiya</small>
           <svg class="arrow" aria-hidden="true"><use href="#out" /></svg>
         </a>
-        <a href="https://youtube.com/@annie-bhaiya?sub_confirmation=1">
+        <a href="https://youtube.com/@annie-bhaiya">
           <svg class="platform" aria-hidden="true"><use href="#youtube" /></svg>
           <span>YouTube</span>
           <small>@annie-bhaiya</small>
@@ -162,7 +173,7 @@
       </nav>
     </main>
     <footer>
-      <span>© 2023 Divyansh Jain</span>
+      <span>© 2026 Divyansh Jain</span>
     </footer>
   </body>
 </html>
