@@ -258,7 +258,7 @@ h2 {
   color: var(--ink);
 }
 
-#theme svg { width: 19px; height: 19px; transition: transform .3s; }
+#theme svg { width: 19px; height: 19px; fill: none; transition: transform .3s; }
 #theme:hover svg { transform: rotate(25deg); }
 #theme .theme-moon, :root[data-theme="light"] #theme .theme-sun { display: none; }
 :root[data-theme="light"] #theme .theme-moon { display: block; }
