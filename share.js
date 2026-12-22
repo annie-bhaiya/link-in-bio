@@ -5,7 +5,7 @@ const updateThemeButton = () => {
   const light = document.documentElement.dataset.theme === "light";
   theme.setAttribute("aria-label", `Switch to ${light ? "dark" : "light"} theme`);
   theme.title = `Switch to ${light ? "dark" : "light"} theme`;
-  themeColor.content = light ? "#f4f1e7" : "#171915";
+  themeColor.content = light ? "#f4f1e7" : "#151512";
 };
 
 updateThemeButton();
