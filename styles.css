@@ -26,7 +26,10 @@
 }
 
 :root {
-  zoom: .8;
+  --page-scale: .8;
+  zoom: var(--page-scale);
+  --target-size: calc(44px / var(--page-scale));
+  --on-lime: #151512;
   --paper: #151512;
   --ink: #f4f1e7;
   --lime: #b5fa28;
@@ -56,7 +59,7 @@
 }
 
 * { box-sizing: border-box; caret-color: var(--accent); }
-::selection { color: var(--ink); background: var(--lime); }
+::selection { color: var(--on-lime); background: var(--lime); }
 
 body {
   position: relative;
@@ -190,7 +193,7 @@ h1 {
   position: relative;
   isolation: isolate;
   font: italic 400 max(1.5rem, 7.3cqw)/1.1 "Instrument Serif", Georgia, serif;
-  color: #151512;
+  color: var(--on-lime);
 }
 
 .role::before, nav a::before {
@@ -250,8 +253,8 @@ h2 {
   display: grid;
   place-items: center;
   cursor: pointer;
-  width: 44px;
-  height: 44px;
+  width: var(--target-size);
+  height: var(--target-size);
   padding: 0;
   border: 0;
   border-radius: 0;
@@ -259,8 +262,11 @@ h2 {
   color: var(--ink);
 }
 
-#theme svg { width: 19px; height: 19px; fill: none; transition: transform .3s; }
-#theme:hover svg { transform: rotate(25deg); }
+#theme svg { width: 19px; height: 19px; fill: none; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  #theme svg { transition: transform .3s; }
+  #theme:hover svg { transform: rotate(25deg); }
+}
 #theme .theme-moon, :root[data-theme="light"] #theme .theme-sun { display: none; }
 :root[data-theme="light"] #theme .theme-moon { display: block; }
 #theme:is(:hover, :focus-visible) { color: var(--accent); }
@@ -273,7 +279,7 @@ h2 {
   color: var(--paper);
   border-radius: 0;
   padding: 0 1.35rem;
-  min-height: 44px;
+  min-height: var(--target-size);
   font: 650 .94rem/1.2 var(--font-sans);
   letter-spacing: -.018em;
 }
@@ -312,19 +318,26 @@ nav a::before {
   clip-path: polygon(0 6%, 91% 0, 100% 3%, 99.5% 56%, 100% 94%, 6% 100%, .5% 95%, 1% 57%);
   transform: scaleX(0);
   transform-origin: left;
-  transition: transform 330ms var(--ease-out);
+}
+
+/* Only light mode keeps readable ink on both sides of a moving highlight. */
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-theme="light"] nav a::before { transition: transform 330ms var(--ease-out); }
 }
 
 .arrow { transition: transform 330ms var(--ease-out); }
 
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+nav a:is(:focus-visible, :active),
+nav a:is(:focus-visible, :active) small { color: var(--on-lime); }
 nav a:is(:focus-visible, :active)::before { transform: scaleX(1); }
-#share:is(:focus-visible, :active) { background: var(--lime); color: var(--ink); }
+#share:is(:focus-visible, :active) { background: var(--lime); color: var(--on-lime); }
 
 @media (hover: hover) {
+  nav a:hover, nav a:hover small { color: var(--on-lime); }
   nav a:hover::before { transform: scaleX(1); }
   nav a:hover .arrow { transform: translate(8%, -8%); }
-  #share:hover { background: var(--lime); color: var(--ink); }
+  #share:hover { background: var(--lime); color: var(--on-lime); }
 }
 
 footer {
@@ -347,6 +360,7 @@ body::after, footer::after {
   pointer-events: none;
 }
 body::after { top: 2rem; }
+:root:not([data-theme="light"]) :is(body, footer)::after { filter: invert(1); }
 
 @media (max-width: 59rem) {
   main { width: 100%; grid-template-columns: 42% 52%; }
@@ -382,5 +396,5 @@ body::after { top: 2rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  nav a::before, .arrow { transition: none; }
+  .arrow { transition: none; }
 }
